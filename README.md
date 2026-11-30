@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Naomi 👋
 
-<!--
-**naomihuonder/naomihuonder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mathematician with a focus on data science and actuarial mathematics (MSc Mathematics, University of Bern).
+I work on pricing and data science in the insurance industry and I'm especially interested in how to evaluate and apply large language models in a reliable way.
 
-Here are some ideas to get you started:
+### What I'm working on
+- 🧪 Experiments on LLM evaluation, starting with how well models understand Romansh
+- 📊 Statistical modelling and data analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools
+- **Programming:** Python · SQL · Java
+- **Data & Cloud:** PostgreSQL · Databricks (pipelines, jobs)
+- **AI & LLMs:** RAG evaluation with LLM-as-a-Judge · AI agents with Orq.ai · Microsoft 365 Copilot
+- **Development:** Git · GitHub · GitLab · VS Code · IntelliJ
+
+### Languages
+Romansh and German (native) · English (C2)
+
+📫 Find me on [LinkedIn](https://www.linkedin.com/in/naomi-huonder-55037b332)
